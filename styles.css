@@ -17,31 +17,31 @@ footer {
 }
 
 .w {
-
+  background-image: url("drum-image/crash.png");
 }
 
 .a {
-
+ background-image: url("drum-image/kick.png");
 }
 
 .s {
-
+  background-image: url("drum-image/snare.png");
 }
 
 .d {
-
+  background-image: url("drum-image/tom1.png");
 }
 
 .j {
-
+ background-image: url("drum-image/tom2.png") ;
 }
 
 .k {
-
+background-image: url("drum-image/tom3.png");
 }
 
 .l {
-
+ background-image: url("drum-image/tom4.png");
 }
 
 .set {
